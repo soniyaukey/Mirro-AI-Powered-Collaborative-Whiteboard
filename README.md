@@ -47,3 +47,6 @@ Open `http://localhost:3001`.
 - `POST /api/boards`
 - `GET /api/boards/:id`
 - `PATCH /api/boards/:id`
+
+## link
+ https://3001-io37r46uggkwcs8zfykcx-7cdab4f4e655a4b3.preview.raccoonai.tech
